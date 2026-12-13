@@ -11,7 +11,7 @@
 
 ## 1. Úvod a proč PC čistit
 
-Jak správně vyčistit a udržovat počítač? Tuto otázku se pokusím nějak rozklíčovat i pro ty (jako já doteď), kteří na tyto aktivity velice spolehlivě kašlou a vědí, že je to potřeba. Půjde hlavně o odstranění prachu, výměnu teplovodivé pasty na procesoru a základní úklid v systému. Pravidelná údržba nevyžaduje složité vybavení, ale výrazně ovlivňuje, jak dobře bude počítač fungovat.
+/Jak správně vyčistit a udržovat počítač?/ Tuto otázku se pokusím nějak rozklíčovat i pro ty (jako já doteď), kteří na tyto aktivity velice spolehlivě kašlou a vědí, že je to potřeba. Půjde hlavně o odstranění prachu, výměnu teplovodivé pasty na procesoru a základní úklid v systému. Pravidelná údržba nevyžaduje složité vybavení, ale výrazně ovlivňuje, jak dobře bude počítač fungovat.
 
 ### Hlavní důvody, proč PC čistit
 - **Nižší teploty a lepší výkon:** Prach ucpává chladiče a ventilátory, takže teplo zůstává uvnitř. Při vysokých teplotách si procesor nebo grafická karta snižují výkon (tzv. *thermal throttling*), aby se nepřehřály.
