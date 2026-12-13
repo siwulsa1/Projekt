@@ -1,4 +1,3 @@
-<img width="640" height="479" alt="images" src="https://github.com/user-attachments/assets/3ea3f33f-e82c-42ca-b17b-ecc6c4ab75eb" />
 # <h1 align="center">Projekt na čištění PC</h1>
 
 ## Základní informace
@@ -75,13 +74,49 @@ Uvnitř počítačové skříně se hromadí nejvíce prachu, který zhoršuje c
 
 <img width="640" height="479" alt="images" src="https://github.com/user-attachments/assets/3ea3f33f-e82c-42ca-b17b-ecc6c4ab75eb" />
 
+---
 
+## 5. Čištění vnějšku PC skříně
 
+Na vnějším povrchu počítačové skříně, v průduších a kolem portů se rychle usazuje prach, který může omezovat nasávání vzduchu dovnitř. Pravidelným otřením zlepšíš proudění vzduchu i celkový vzhled sestavy.
 
+### Plechové a plastové části skříně
+- **Vnější plášť a čelní panel:** Otři suchou nebo jen mírně navlhčenou utěrkou z mikrovlákna, aby se na povrchu nedržel prach a otisky prstů.
+- **Větrací mřížky a perforace:** Usazený prach v mřížkách opatrně uvolni jemným štětcem a vyfoukej stlačeným vzduchem směrem ven od skříně.
 
+### Průhledná bočnice (temperované sklo / plexisklo)
+- **Skleněná bočnice:** Vyčisti utěrkou z mikrovlákna a šetrným přípravkem na sklo nebo displeje (nastříkej ho vždy na utěrku, ne přímo na skříň).
+- **Akrylátová (plexisklová) bočnice:** Používej pouze velmi jemnou mikrovláknovou utěrku bez tlaku a bez alkoholu, protože plexisklo se snadno poškrábe nebo zmatní.
 
+### Konektory, tlačítka a spodní část skříně
+- **USB, audio a zadní porty:** Prach z konektorů na předním panelu i na zadní straně skříně opatrně vyfoukej stlačeným vzduchem – nikdy do portů nestrkej kovové předměty.
+- **Spodní nožičky a prostor pod PC:** Otři spodní část skříně a místo, kde počítač stojí (zvlášť pokud je na zemi), protože právě odtud ventilátory nasávají nejvíce prachu.
 
+---
 
+## 6. Softwarové čištění a optimalizace systému
+
+Po fyzickém vyčištění se vyplatí udělat pořádek i v operačním systému. Pomůže to uvolnit místo na disku, zrychlit spouštění počítače a udržet systém bezpečný.
+
+- **Dočasné soubory a koš:** Smaž zbytečné dočasné soubory a vyprázdni koš (např. pomocí vestavěného nástroje *Vyčištění disku* nebo *Úložiště* ve Windows).
+- **Programy po spuštění:** Zakaž nepotřebné aplikace, které se automaticky zapínají při startu systému (v *Správci úloh* na kartě *Spouštění*), čímž zkrátíš dobu načítání PC.
+- **Odinstalace nepoužívaného softwaru:** Odstraň programy a hry, které už nepoužíváš a zabírají místo.
+- **Aktualizace a kontrola zabezpečení:** Nainstaluj důležité aktualizace operačního systému a ovladačů a proveď kontrolu počítače antivirem.
+
+---
+
+## 7. Závěr a doporučený interval údržby
+
+Pravidelná údržba nevyžaduje mnoho času, ale předchází přehřívání, hlučnosti i zbytečným poruchám. Nejlepší je přizpůsobit interval prostředí, ve kterém počítač stojí (více prachu znamená častější čištění).
+
+| Činnost | Doporučený interval | Poznámka |
+| :--- | :--- | :--- |
+| **Prachové filtry a vnější skříň** | Každé 1–3 měsíce | Častěji při domácích mazlíčcích nebo PC na zemi |
+| **Vnitřní prach (ventilátory, chladiče)** | Každých 3–6 měsíců | Vždy vyfoukat s přidržením ventilátorů |
+| **Softwarový úklid a aktualizace** | 1× za měsíc až čtvrtletí | Dočasné soubory, programy po startu, antivir |
+| **Výměna teplovodivé pasty na CPU** | 1× za 1–2 roky (nebo při vysokých teplotách) | Jen pokud teploty znatelně stoupnou |
+
+*Shrnutí:* Krátká a pravidelná péče udrží počítač tichý, chladný a spolehlivý po dlouhou dobu.
 
 
 
