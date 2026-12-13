@@ -9,6 +9,46 @@
 
 ---
 
+## 1. Úvod a proč PC čistit
+
+Jak správně vyčistit a udržovat počítač? Tuto otázku se pokusím nějak rozklíčovat i pro ty (jako já doteď), kteří na tyto aktivity velice spolehlivě kašlou a vědí, že je to potřeba. Půjde hlavně o odstranění prachu, výměnu teplovodivé pasty na procesoru a základní úklid v systému. Pravidelná údržba nevyžaduje složité vybavení, ale výrazně ovlivňuje, jak dobře bude počítač fungovat.
+
+### Hlavní důvody, proč PC čistit
+- **Nižší teploty a lepší výkon:** Prach ucpává chladiče a ventilátory, takže teplo zůstává uvnitř. Při vysokých teplotách si procesor nebo grafická karta snižují výkon (tzv. *thermal throttling*), aby se nepřehřály.
+- **Tišší chod:** Zaprášené ventilátory se musí točit na vyšší otáčky, aby počítač uchladily, což způsobuje zbytečný hluk.
+- **Delší životnost součástek:** Dlouhodobé přehřívání namáhá elektroniku, ložiska ventilátorů i samotnou teplovodivou pastu, která rychleji vysychá.
+- **Přehlednější a svižnější systém:** Občasný úklid nepotřebných souborů a programů uvolní místo na disku a pomůže udržet počítač v dobré kondici.
+  
+---
+
+## 2. Potřebné pomůcky a nářadí
+
+Před začátkem práce je dobré připravit si všechny nástroje na jedno místo. Není potřeba žádné drahé profesionální vybavení, stačí několik základních věcí.
+
+### Základní výbava na čištění prachu a povrchů
+- **Stlačený vzduch ve spreji (nebo elektrický ofukovač):** Slouží k šetrnému vyfoukání prachu z chladičů, ventilátorů a hůře přístupných míst.
+- **Jemný antistatický štětec:** Pomůže uvolnit usazený a přilepený prach z lopatek ventilátorů nebo z žeber pasivu, který samotný vzduch neodfoukne.
+- **Utěrky z mikrovlákna:** Nepouštějí vlákna a nepoškrábou povrch – ideální na utření skříně, prachových filtrů i displeje.
+- **Čistič na displeje (bez alkoholu a čpavku):** Pro bezpečné očištění monitoru bez poškození antireflexní vrstvy.
+- **Křížový šroubovák (PH1 / PH2):** Na povolení šroubků bočnice skříně a případné uvolnění ventilátorů nebo chladiče.
+
+### Pomůcky pro výměnu teplovodivé pasty
+- **Nová teplovodivá pasta:** Zajišťuje efektivní přenos tepla mezi procesorem a základnou chladiče (např. *Arctic MX-4* nebo *MX-6*).
+- **Isopropylalkohol (IPA) nebo čisticí ubrousky na elektroniku:** Rychle se odpařuje a bez zbytků rozpustí starou, zaschlou teplovodivou pastu.
+- **Papírové utěrky nebo vatové tyčinky:** Na opatrné setření rozpuštěné staré pasty z povrchu procesoru (IHS) a chladiče.
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## <h1 align="center">**Bezpečnost**</h1>
 Dodržování bezpečnostních zásad chrání nejen tvé zdraví, ale i drahé komponenty a uložená data před nevratným poškozením.
 
