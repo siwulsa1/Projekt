@@ -1,1 +1,1 @@
-# Projekt-do-koly
+# Projekt-do-školy
