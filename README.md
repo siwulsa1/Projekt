@@ -1,3 +1,4 @@
+<img width="640" height="479" alt="images" src="https://github.com/user-attachments/assets/3ea3f33f-e82c-42ca-b17b-ecc6c4ab75eb" />
 # <h1 align="center">Projekt na čištění PC</h1>
 
 ## Základní informace
@@ -72,7 +73,7 @@ Uvnitř počítačové skříně se hromadí nejvíce prachu, který zhoršuje c
 3. **Nanesení nové pasty:** Doprostřed procesoru nanes tenkou vrstvu nové teplovodivé pasty (např. malé zrnko hrášku nebo tenký křížek). Pastu nemusíš roztírat prstem – rovnoměrně se rozprostře po přitlačení chladiče.
 4. **Zpětná montáž:** Nasaď chladič zpět na procesor, rovnoměrně a s citem dotáhni upevnění a zapoj zpět kabel ventilátoru do správného konektoru (obvykle `CPU_FAN`) na základní desce.
 
-
+<img width="640" height="479" alt="images" src="https://github.com/user-attachments/assets/3ea3f33f-e82c-42ca-b17b-ecc6c4ab75eb" />
 
 
 
