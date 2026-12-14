@@ -11,7 +11,7 @@
 
 ## 1. Úvod a proč PC čistit
 
-*Jak správně vyčistit a udržovat počítač?* Tuto otázku se pokusím nějak rozklíčovat i pro ty (jako já doteď), kteří na tyto aktivity velice spolehlivě kašlou a vědí, že je to potřeba. Půjde hlavně o odstranění prachu, výměnu teplovodivé pasty na procesoru a základní úklid v systému. Pravidelná údržba nevyžaduje složité vybavení, ale výrazně ovlivňuje, jak dobře bude počítač fungovat.
+**Jak správně vyčistit a udržovat počítač?** *Tuto otázku se pokusím nějak rozklíčovat i pro ty (jako já doteď), kteří na tyto aktivity velice spolehlivě kašlou a vědí, že je to potřeba. Půjde hlavně o odstranění prachu, výměnu teplovodivé pasty na procesoru a základní úklid v systému. Pravidelná údržba nevyžaduje složité vybavení, ale výrazně ovlivňuje, jak dobře bude počítač fungovat.*
 
 ### Hlavní důvody, proč PC čistit
 - **Nižší teploty a lepší výkon:** Prach ucpává chladiče a ventilátory, takže teplo zůstává uvnitř. Při vysokých teplotách si procesor nebo grafická karta snižují výkon (tzv. *thermal throttling*), aby se nepřehřály.
@@ -23,7 +23,7 @@
 
 ## 2. Potřebné pomůcky a nářadí
 
-Před začátkem práce je dobré připravit si všechny nástroje na jedno místo. Stačí několik základních věcí.
+*Před začátkem práce je dobré připravit si všechny nástroje na jedno místo. Stačí několik základních věcí.*
 
 ### Základní výbava na čištění prachu a povrchů
 - **Stlačený vzduch ve spreji (nebo elektrický ofukovač):** Slouží k šetrnému vyfoukání prachu z chladičů, ventilátorů a hůře přístupných míst *(v mém případě se bude jednat o kompresor, je to taky možnost jak to udělat)*.
@@ -39,7 +39,7 @@ Před začátkem práce je dobré připravit si všechny nástroje na jedno mís
 ---
 
 ## 3. Bezpečnost
-Dodržování bezpečnostních zásad chrání nejen tvé zdraví, ale i drahé komponenty a uložená data před nevratným poškozením.
+*Dodržování bezpečnostních zásad chrání nejen tvé zdraví, ale i drahé komponenty a uložená data před nevratným poškozením.*
 
 > [!WARNING]
 > **Před otevřením skříně vždy vypni PC a vytáhni napájecí kabel ze zásuvky.**
@@ -59,7 +59,7 @@ Dodržování bezpečnostních zásad chrání nejen tvé zdraví, ale i drahé 
 
 ## 4. Čištění vnitřku PC a výměna teplovodivé pasty
 
-Uvnitř počítačové skříně se hromadí nejvíce prachu, který zhoršuje chlazení. Po vyčištění prachu následuje výměna teplovodivé pasty, která zlepšuje přenos tepla mezi procesorem a chladičem.
+*Uvnitř počítačové skříně se hromadí nejvíce prachu, který zhoršuje chlazení. Po vyčištění prachu následuje výměna teplovodivé pasty, která zlepšuje přenos tepla mezi procesorem a chladičem.*
 
 ### Odstranění prachu z vnitřku PC
 - **Prachové filtry a mřížky:** Vyjmi prachové filtry, vysaj nebo vyfoukej z nich prach a případně je otři vlhkou utěrkou z mikrovlákna (před vrácením musí být dokonale suché).
@@ -78,7 +78,7 @@ Uvnitř počítačové skříně se hromadí nejvíce prachu, který zhoršuje c
 
 ## 5. Čištění vnějšku PC skříně
 
-Na vnějším povrchu počítačové skříně, v průduších a kolem portů se rychle usazuje prach, který může omezovat nasávání vzduchu dovnitř. Pravidelným otřením zlepšíš proudění vzduchu i celkový vzhled sestavy.
+*Na vnějším povrchu počítačové skříně, v průduších a kolem portů se rychle usazuje prach, který může omezovat nasávání vzduchu dovnitř. Pravidelným otřením zlepšíš proudění vzduchu i celkový vzhled sestavy.*
 
 ### Plechové a plastové části skříně
 - **Vnější plášť a čelní panel:** Otři suchou nebo jen mírně navlhčenou utěrkou z mikrovlákna, aby se na povrchu nedržel prach a otisky prstů.
@@ -96,7 +96,7 @@ Na vnějším povrchu počítačové skříně, v průduších a kolem portů se
 
 ## 6. Softwarové čištění a optimalizace systému
 
-Po fyzickém vyčištění se vyplatí udělat pořádek i v operačním systému. Pomůže to uvolnit místo na disku, zrychlit spouštění počítače a udržet systém bezpečný.
+*Po fyzickém vyčištění se vyplatí udělat pořádek i v operačním systému. Pomůže to uvolnit místo na disku, zrychlit spouštění počítače a udržet systém bezpečný.*
 
 - **Dočasné soubory a koš:** Smaž zbytečné dočasné soubory a vyprázdni koš (např. pomocí vestavěného nástroje *Vyčištění disku* nebo *Úložiště* ve Windows).
 - **Programy po spuštění:** Zakaž nepotřebné aplikace, které se automaticky zapínají při startu systému (v *Správci úloh* na kartě *Spouštění*), čímž zkrátíš dobu načítání PC.
@@ -107,7 +107,7 @@ Po fyzickém vyčištění se vyplatí udělat pořádek i v operačním systém
 
 ## 7. Závěr a doporučený interval údržby
 
-Pravidelná údržba nevyžaduje mnoho času, ale předchází přehřívání, hlučnosti i zbytečným poruchám. Nejlepší je přizpůsobit interval prostředí, ve kterém počítač stojí (více prachu znamená častější čištění).
+*Pravidelná údržba nevyžaduje mnoho času, ale předchází přehřívání, hlučnosti i zbytečným poruchám. Nejlepší je přizpůsobit interval prostředí, ve kterém počítač stojí (více prachu znamená častější čištění).*
 
 | Činnost | Doporučený interval | Poznámka |
 | :--- | :--- | :--- |
