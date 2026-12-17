@@ -4,7 +4,6 @@
 - Když čistíme PC, je potřeba ho vyčistit nejen od prachu, ale také od zbytečností v softwaru, které jen napomáhají k pomalosti našeho počítače. Tudíž je jasné, že základní rozdělení bude na fyzické (hardwarové) a systémové (softwarové)
 - Musíme dbát také na bezpečnost, což je velice podstatná složka, ačkoliv se to třeba někomu nezdá jako důležitost
   - Především jde o úraz elektrickým proudem, dále se můžeme poranit o ostré části jednotlivých komponentů
-  - Další, spíše psychický, úraz může nastat, když nějaký drahý komponent poničíme, bude to bolet nejen peněženku, ale také naši psychiku
 - Do tohoto projektu také zařadím i výměnu pasty na procesoru, což počítám také jako součást údržby
 
 ---
