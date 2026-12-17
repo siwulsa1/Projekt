@@ -118,6 +118,8 @@
 
 *Shrnutí:* Krátká a pravidelná péče udrží počítač tichý, chladný a spolehlivý po dlouhou dobu.
 
+TEPLOTY PŘED ČIŠTĚNÍM
+
 <img width="525" height="151" alt="Snímek obrazovky 2026-12-16 160616" src="https://github.com/user-attachments/assets/0f337296-ed54-441a-9261-4838b63d6690" />
 <img width="512" height="61" alt="Snímek obrazovky 2026-12-16 160630" src="https://github.com/user-attachments/assets/3c1bdb0d-c3d9-48b5-9dc6-98cbca426a4b" />
 <img width="535" height="139" alt="Snímek obrazovky 2026-12-16 160557" src="https://github.com/user-attachments/assets/063bd237-e8b1-4d05-8409-7a9226407120" />
